@@ -6,7 +6,7 @@
   <link href="https://hwnote.space/atom.xml" rel="self"/>
   
   <link href="https://hwnote.space/"/>
-  <updated>2026-10-04T17:54:12.989Z</updated>
+  <updated>2026-12-11T23:05:05.109Z</updated>
   <id>https://hwnote.space/</id>
   
   <author>
@@ -15,6 +15,27 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>恶堕日记</title>
+    <link href="https://hwnote.space/posts/2026/12/12/fall-diary/"/>
+    <id>https://hwnote.space/posts/2026/12/12/fall-diary/</id>
+    <published>2026-12-11T21:30:11.000Z</published>
+    <updated>2026-12-11T23:05:05.109Z</updated>
+    
+    
+    <summary type="html">晚上实在是睡不着，失眠的厉害，一直在反思这几年为什么堕落成这个样子</summary>
+    
+    
+    
+    <category term="想法思考" scheme="https://hwnote.space/categories/%E6%83%B3%E6%B3%95%E6%80%9D%E8%80%83/"/>
+    
+    
+    <category term="孤独" scheme="https://hwnote.space/tags/%E5%AD%A4%E7%8B%AC/"/>
+    
+    <category term="反思" scheme="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/"/>
+    
+  </entry>
   
   <entry>
     <title>北京</title>
@@ -102,15 +123,15 @@
     <category term="信号与系统" scheme="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
     
     
-    <category term="DTFT" scheme="https://hwnote.space/tags/DTFT/"/>
-    
     <category term="信号与系统" scheme="https://hwnote.space/tags/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
-    
-    <category term="LTI系统" scheme="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/"/>
     
     <category term="离散时间系统" scheme="https://hwnote.space/tags/%E7%A6%BB%E6%95%A3%E6%97%B6%E9%97%B4%E7%B3%BB%E7%BB%9F/"/>
     
+    <category term="DTFT" scheme="https://hwnote.space/tags/DTFT/"/>
+    
     <category term="Z变换" scheme="https://hwnote.space/tags/Z%E5%8F%98%E6%8D%A2/"/>
+    
+    <category term="LTI系统" scheme="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/"/>
     
   </entry>
   
@@ -133,11 +154,11 @@
     
     <category term="信号与系统" scheme="https://hwnote.space/tags/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
     
+    <category term="LTI系统" scheme="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/"/>
+    
     <category term="傅里叶变换" scheme="https://hwnote.space/tags/%E5%82%85%E9%87%8C%E5%8F%B6%E5%8F%98%E6%8D%A2/"/>
     
     <category term="拉普拉斯变换" scheme="https://hwnote.space/tags/%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E5%8F%98%E6%8D%A2/"/>
-    
-    <category term="LTI系统" scheme="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/"/>
     
   </entry>
   
@@ -173,10 +194,10 @@
     <link href="https://hwnote.space/posts/2026/08/22/relearning-english/"/>
     <id>https://hwnote.space/posts/2026/08/22/relearning-english/</id>
     <published>2026-08-22T15:50:57.000Z</published>
-    <updated>2026-08-22T06:47:25.273Z</updated>
+    <updated>2026-12-11T21:29:36.225Z</updated>
     
     
-    <summary type="html">重新学英语以后，我开始看见一句话是怎么长出来的，也重新想起：语言除了讲清楚事情，还要接住一个人。</summary>
+    <summary type="html">关于重新学英语背单词的一些奇妙调研</summary>
     
     
     
@@ -208,11 +229,11 @@
     <category term="折腾杂项" scheme="https://hwnote.space/categories/%E6%8A%98%E8%85%BE%E6%9D%82%E9%A1%B9/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
+    <category term="折腾的小杂项" scheme="https://hwnote.space/tags/%E6%8A%98%E8%85%BE%E7%9A%84%E5%B0%8F%E6%9D%82%E9%A1%B9/"/>
     
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
-    <category term="折腾的小杂项" scheme="https://hwnote.space/tags/%E6%8A%98%E8%85%BE%E7%9A%84%E5%B0%8F%E6%9D%82%E9%A1%B9/"/>
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
   </entry>
   
@@ -406,13 +427,13 @@
     <category term="想法思考" scheme="https://hwnote.space/categories/%E6%83%B3%E6%B3%95%E6%80%9D%E8%80%83/"/>
     
     
-    <category term="AI" scheme="https://hwnote.space/tags/AI/"/>
+    <category term="写作" scheme="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/"/>
     
     <category term="实践" scheme="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/"/>
     
-    <category term="写作" scheme="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/"/>
-    
     <category term="反思" scheme="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/"/>
+    
+    <category term="AI" scheme="https://hwnote.space/tags/AI/"/>
     
   </entry>
   
@@ -431,9 +452,9 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
-    
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
     <category term="投资" scheme="https://hwnote.space/tags/%E6%8A%95%E8%B5%84/"/>
     
@@ -458,15 +479,15 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
-    
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
-    <category term="调研报告" scheme="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"/>
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
     <category term="烹饪" scheme="https://hwnote.space/tags/%E7%83%B9%E9%A5%AA/"/>
     
     <category term="美食" scheme="https://hwnote.space/tags/%E7%BE%8E%E9%A3%9F/"/>
+    
+    <category term="调研报告" scheme="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"/>
     
   </entry>
   
@@ -593,9 +614,9 @@
     
     <category term="一些思考" scheme="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/"/>
     
-    <category term="爱情" scheme="https://hwnote.space/tags/%E7%88%B1%E6%83%85/"/>
-    
     <category term="理想主义" scheme="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/"/>
+    
+    <category term="爱情" scheme="https://hwnote.space/tags/%E7%88%B1%E6%83%85/"/>
     
     <category term="考研" scheme="https://hwnote.space/tags/%E8%80%83%E7%A0%94/"/>
     
@@ -680,9 +701,9 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
-    
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
     <category term="健身" scheme="https://hwnote.space/tags/%E5%81%A5%E8%BA%AB/"/>
     
@@ -707,9 +728,9 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
-    
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
     <category term="形象管理" scheme="https://hwnote.space/tags/%E5%BD%A2%E8%B1%A1%E7%AE%A1%E7%90%86/"/>
     
@@ -734,9 +755,9 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
-    
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
     <category term="形象管理" scheme="https://hwnote.space/tags/%E5%BD%A2%E8%B1%A1%E7%AE%A1%E7%90%86/"/>
     
@@ -761,9 +782,9 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
-    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
-    
     <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
+    <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
     <category term="形象管理" scheme="https://hwnote.space/tags/%E5%BD%A2%E8%B1%A1%E7%AE%A1%E7%90%86/"/>
     
@@ -788,15 +809,15 @@
     <category term="生活美学" scheme="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
     
+    <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
     <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
-    <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    <category term="调研报告" scheme="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"/>
     
     <category term="眼镜" scheme="https://hwnote.space/tags/%E7%9C%BC%E9%95%9C/"/>
     
     <category term="配镜" scheme="https://hwnote.space/tags/%E9%85%8D%E9%95%9C/"/>
-    
-    <category term="调研报告" scheme="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"/>
     
   </entry>
   
@@ -819,13 +840,13 @@
     
     <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
-    <category term="AIGC" scheme="https://hwnote.space/tags/AIGC/"/>
-    
     <category term="速成教程" scheme="https://hwnote.space/tags/%E9%80%9F%E6%88%90%E6%95%99%E7%A8%8B/"/>
     
     <category term="信息安全" scheme="https://hwnote.space/tags/%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/"/>
     
     <category term="密码学" scheme="https://hwnote.space/tags/%E5%AF%86%E7%A0%81%E5%AD%A6/"/>
+    
+    <category term="AIGC" scheme="https://hwnote.space/tags/AIGC/"/>
     
   </entry>
   
@@ -877,9 +898,9 @@
     
     <category term="信号与系统" scheme="https://hwnote.space/tags/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/"/>
     
-    <category term="学习笔记" scheme="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
-    
     <category term="速成教程" scheme="https://hwnote.space/tags/%E9%80%9F%E6%88%90%E6%95%99%E7%A8%8B/"/>
+    
+    <category term="学习笔记" scheme="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
     
   </entry>
   
@@ -902,9 +923,9 @@
     
     <category term="PDF" scheme="https://hwnote.space/tags/PDF/"/>
     
-    <category term="学习笔记" scheme="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
-    
     <category term="速成教程" scheme="https://hwnote.space/tags/%E9%80%9F%E6%88%90%E6%95%99%E7%A8%8B/"/>
+    
+    <category term="学习笔记" scheme="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
     
     <category term="雷达信号处理" scheme="https://hwnote.space/tags/%E9%9B%B7%E8%BE%BE%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/"/>
     
@@ -954,13 +975,13 @@
     
     <category term="一些思考" scheme="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/"/>
     
+    <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
+    
     <category term="成长" scheme="https://hwnote.space/tags/%E6%88%90%E9%95%BF/"/>
     
     <category term="记忆" scheme="https://hwnote.space/tags/%E8%AE%B0%E5%BF%86/"/>
     
     <category term="认知" scheme="https://hwnote.space/tags/%E8%AE%A4%E7%9F%A5/"/>
-    
-    <category term="生活美学" scheme="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/"/>
     
   </entry>
   
@@ -983,13 +1004,13 @@
     
     <category term="对话" scheme="https://hwnote.space/tags/%E5%AF%B9%E8%AF%9D/"/>
     
-    <category term="哲学" scheme="https://hwnote.space/tags/%E5%93%B2%E5%AD%A6/"/>
-    
     <category term="意识" scheme="https://hwnote.space/tags/%E6%84%8F%E8%AF%86/"/>
     
     <category term="自由意志" scheme="https://hwnote.space/tags/%E8%87%AA%E7%94%B1%E6%84%8F%E5%BF%97/"/>
     
     <category term="涌现" scheme="https://hwnote.space/tags/%E6%B6%8C%E7%8E%B0/"/>
+    
+    <category term="哲学" scheme="https://hwnote.space/tags/%E5%93%B2%E5%AD%A6/"/>
     
   </entry>
   
@@ -1012,9 +1033,9 @@
     
     <category term="存在主义" scheme="https://hwnote.space/tags/%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89/"/>
     
-    <category term="实践" scheme="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/"/>
-    
     <category term="理想主义" scheme="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/"/>
+    
+    <category term="实践" scheme="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/"/>
     
     <category term="价值论" scheme="https://hwnote.space/tags/%E4%BB%B7%E5%80%BC%E8%AE%BA/"/>
     
@@ -1095,9 +1116,9 @@
     
     <category term="关系" scheme="https://hwnote.space/tags/%E5%85%B3%E7%B3%BB/"/>
     
-    <category term="反思" scheme="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/"/>
-    
     <category term="主体性" scheme="https://hwnote.space/tags/%E4%B8%BB%E4%BD%93%E6%80%A7/"/>
+    
+    <category term="反思" scheme="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/"/>
     
     <category term="认知" scheme="https://hwnote.space/tags/%E8%AE%A4%E7%9F%A5/"/>
     
@@ -1120,13 +1141,13 @@
     
     <category term="一些思考" scheme="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/"/>
     
+    <category term="写作" scheme="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/"/>
+    
     <category term="成长" scheme="https://hwnote.space/tags/%E6%88%90%E9%95%BF/"/>
     
     <category term="记忆" scheme="https://hwnote.space/tags/%E8%AE%B0%E5%BF%86/"/>
     
     <category term="理想主义" scheme="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/"/>
-    
-    <category term="写作" scheme="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/"/>
     
   </entry>
   
@@ -1201,9 +1222,9 @@
     
     <category term="一些思考" scheme="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/"/>
     
-    <category term="爱情" scheme="https://hwnote.space/tags/%E7%88%B1%E6%83%85/"/>
-    
     <category term="记忆" scheme="https://hwnote.space/tags/%E8%AE%B0%E5%BF%86/"/>
+    
+    <category term="爱情" scheme="https://hwnote.space/tags/%E7%88%B1%E6%83%85/"/>
     
     <category term="实践" scheme="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/"/>
     
@@ -1591,11 +1612,11 @@
     
     <category term="一些思考" scheme="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/"/>
     
+    <category term="写作" scheme="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/"/>
+    
     <category term="存在主义" scheme="https://hwnote.space/tags/%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89/"/>
     
     <category term="理想主义" scheme="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/"/>
-    
-    <category term="写作" scheme="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/"/>
     
   </entry>
   
@@ -2320,11 +2341,11 @@
   </entry>
   
   <entry>
-    <title>优劣解距离法-TOPSIS</title>
-    <link href="https://hwnote.space/posts/2025/04/01/topsis/"/>
-    <id>https://hwnote.space/posts/2025/04/01/topsis/</id>
+    <title>模糊综合评价法-FCE</title>
+    <link href="https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/"/>
+    <id>https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/</id>
     <published>2025-04-01T10:14:11.000Z</published>
-    <updated>2026-08-09T10:26:37.992Z</updated>
+    <updated>2026-09-02T05:53:13.783Z</updated>
     
     
     <summary type="html">一种基于模糊数学理论的多因素综合评价方法</summary>
@@ -2343,11 +2364,11 @@
   </entry>
   
   <entry>
-    <title>模糊综合评价法-FCE</title>
-    <link href="https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/"/>
-    <id>https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/</id>
+    <title>优劣解距离法-TOPSIS</title>
+    <link href="https://hwnote.space/posts/2025/04/01/topsis/"/>
+    <id>https://hwnote.space/posts/2025/04/01/topsis/</id>
     <published>2025-04-01T10:14:11.000Z</published>
-    <updated>2026-09-02T05:53:13.783Z</updated>
+    <updated>2026-08-09T10:26:37.992Z</updated>
     
     
     <summary type="html">一种基于模糊数学理论的多因素综合评价方法</summary>

@@ -9,8 +9,31 @@
     <atom:link href="https://hwnote.space/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>一个工科生的个人博客，记录技术学习、工程实践与对生活和认知的思考。</description>
-    <pubDate>Sun, 04 Oct 2026 17:54:12 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 23:05:05 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>恶堕日记</title>
+      <link>https://hwnote.space/posts/2026/12/12/fall-diary/</link>
+      <guid>https://hwnote.space/posts/2026/12/12/fall-diary/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:30:11 GMT</pubDate>
+      
+      <description>晚上实在是睡不着，失眠的厉害，一直在反思这几年为什么堕落成这个样子</description>
+      
+      
+      
+      
+      <category domain="https://hwnote.space/categories/%E6%83%B3%E6%B3%95%E6%80%9D%E8%80%83/">想法思考</category>
+      
+      
+      <category domain="https://hwnote.space/tags/%E5%AD%A4%E7%8B%AC/">孤独</category>
+      
+      <category domain="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/">反思</category>
+      
+      
+      <comments>https://hwnote.space/posts/2026/12/12/fall-diary/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>北京</title>
@@ -103,15 +126,15 @@
       <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/">信号与系统</category>
       
       
-      <category domain="https://hwnote.space/tags/DTFT/">DTFT</category>
-      
       <category domain="https://hwnote.space/tags/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/">信号与系统</category>
-      
-      <category domain="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/">LTI系统</category>
       
       <category domain="https://hwnote.space/tags/%E7%A6%BB%E6%95%A3%E6%97%B6%E9%97%B4%E7%B3%BB%E7%BB%9F/">离散时间系统</category>
       
+      <category domain="https://hwnote.space/tags/DTFT/">DTFT</category>
+      
       <category domain="https://hwnote.space/tags/Z%E5%8F%98%E6%8D%A2/">Z变换</category>
+      
+      <category domain="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/">LTI系统</category>
       
       
       <comments>https://hwnote.space/posts/2026/08/30/discrete-z-transform-knowledge-tree/#disqus_thread</comments>
@@ -136,11 +159,11 @@
       
       <category domain="https://hwnote.space/tags/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/">信号与系统</category>
       
+      <category domain="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/">LTI系统</category>
+      
       <category domain="https://hwnote.space/tags/%E5%82%85%E9%87%8C%E5%8F%B6%E5%8F%98%E6%8D%A2/">傅里叶变换</category>
       
       <category domain="https://hwnote.space/tags/%E6%8B%89%E6%99%AE%E6%8B%89%E6%96%AF%E5%8F%98%E6%8D%A2/">拉普拉斯变换</category>
-      
-      <category domain="https://hwnote.space/tags/LTI%E7%B3%BB%E7%BB%9F/">LTI系统</category>
       
       
       <comments>https://hwnote.space/posts/2026/08/30/fourier-laplace-knowledge-tree/#disqus_thread</comments>
@@ -182,7 +205,7 @@
       <guid>https://hwnote.space/posts/2026/08/22/relearning-english/</guid>
       <pubDate>Sat, 22 Aug 2026 15:50:57 GMT</pubDate>
       
-      <description>重新学英语以后，我开始看见一句话是怎么长出来的，也重新想起：语言除了讲清楚事情，还要接住一个人。</description>
+      <description>关于重新学英语背单词的一些奇妙调研</description>
       
       
       
@@ -217,11 +240,11 @@
       <category domain="https://hwnote.space/categories/%E6%8A%98%E8%85%BE%E6%9D%82%E9%A1%B9/">折腾杂项</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
+      <category domain="https://hwnote.space/tags/%E6%8A%98%E8%85%BE%E7%9A%84%E5%B0%8F%E6%9D%82%E9%A1%B9/">折腾的小杂项</category>
       
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
-      <category domain="https://hwnote.space/tags/%E6%8A%98%E8%85%BE%E7%9A%84%E5%B0%8F%E6%9D%82%E9%A1%B9/">折腾的小杂项</category>
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       
       <comments>https://hwnote.space/posts/2026/08/14/hwt/#disqus_thread</comments>
@@ -431,13 +454,13 @@
       <category domain="https://hwnote.space/categories/%E6%83%B3%E6%B3%95%E6%80%9D%E8%80%83/">想法思考</category>
       
       
-      <category domain="https://hwnote.space/tags/AI/">AI</category>
+      <category domain="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/">写作</category>
       
       <category domain="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/">实践</category>
       
-      <category domain="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/">写作</category>
-      
       <category domain="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/">反思</category>
+      
+      <category domain="https://hwnote.space/tags/AI/">AI</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/28/mirror-and-stone/#disqus_thread</comments>
@@ -458,9 +481,9 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
-      
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       <category domain="https://hwnote.space/tags/%E6%8A%95%E8%B5%84/">投资</category>
       
@@ -487,15 +510,15 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
-      
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
-      <category domain="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/">调研报告</category>
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       <category domain="https://hwnote.space/tags/%E7%83%B9%E9%A5%AA/">烹饪</category>
       
       <category domain="https://hwnote.space/tags/%E7%BE%8E%E9%A3%9F/">美食</category>
+      
+      <category domain="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/">调研报告</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/22/cooking-research-report/#disqus_thread</comments>
@@ -632,9 +655,9 @@
       
       <category domain="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/">一些思考</category>
       
-      <category domain="https://hwnote.space/tags/%E7%88%B1%E6%83%85/">爱情</category>
-      
       <category domain="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/">理想主义</category>
+      
+      <category domain="https://hwnote.space/tags/%E7%88%B1%E6%83%85/">爱情</category>
       
       <category domain="https://hwnote.space/tags/%E8%80%83%E7%A0%94/">考研</category>
       
@@ -725,9 +748,9 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
-      
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       <category domain="https://hwnote.space/tags/%E5%81%A5%E8%BA%AB/">健身</category>
       
@@ -754,9 +777,9 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
-      
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       <category domain="https://hwnote.space/tags/%E5%BD%A2%E8%B1%A1%E7%AE%A1%E7%90%86/">形象管理</category>
       
@@ -783,9 +806,9 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
-      
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       <category domain="https://hwnote.space/tags/%E5%BD%A2%E8%B1%A1%E7%AE%A1%E7%90%86/">形象管理</category>
       
@@ -812,9 +835,9 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
-      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
-      
       <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
+      <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
       <category domain="https://hwnote.space/tags/%E5%BD%A2%E8%B1%A1%E7%AE%A1%E7%90%86/">形象管理</category>
       
@@ -841,15 +864,15 @@
       <category domain="https://hwnote.space/categories/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
+      <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
       <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
-      <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      <category domain="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/">调研报告</category>
       
       <category domain="https://hwnote.space/tags/%E7%9C%BC%E9%95%9C/">眼镜</category>
       
       <category domain="https://hwnote.space/tags/%E9%85%8D%E9%95%9C/">配镜</category>
-      
-      <category domain="https://hwnote.space/tags/%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/">调研报告</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/07/eyewear-research-report/#disqus_thread</comments>
@@ -874,13 +897,13 @@
       
       <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
-      <category domain="https://hwnote.space/tags/AIGC/">AIGC</category>
-      
       <category domain="https://hwnote.space/tags/%E9%80%9F%E6%88%90%E6%95%99%E7%A8%8B/">速成教程</category>
       
       <category domain="https://hwnote.space/tags/%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/">信息安全</category>
       
       <category domain="https://hwnote.space/tags/%E5%AF%86%E7%A0%81%E5%AD%A6/">密码学</category>
+      
+      <category domain="https://hwnote.space/tags/AIGC/">AIGC</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/06/info-security-knowledge-base/#disqus_thread</comments>
@@ -936,9 +959,9 @@
       
       <category domain="https://hwnote.space/tags/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/">信号与系统</category>
       
-      <category domain="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</category>
-      
       <category domain="https://hwnote.space/tags/%E9%80%9F%E6%88%90%E6%95%99%E7%A8%8B/">速成教程</category>
+      
+      <category domain="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/06/signals-systems-notes/#disqus_thread</comments>
@@ -963,9 +986,9 @@
       
       <category domain="https://hwnote.space/tags/PDF/">PDF</category>
       
-      <category domain="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</category>
-      
       <category domain="https://hwnote.space/tags/%E9%80%9F%E6%88%90%E6%95%99%E7%A8%8B/">速成教程</category>
+      
+      <category domain="https://hwnote.space/tags/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/">学习笔记</category>
       
       <category domain="https://hwnote.space/tags/%E9%9B%B7%E8%BE%BE%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/">雷达信号处理</category>
       
@@ -1019,13 +1042,13 @@
       
       <category domain="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/">一些思考</category>
       
+      <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
+      
       <category domain="https://hwnote.space/tags/%E6%88%90%E9%95%BF/">成长</category>
       
       <category domain="https://hwnote.space/tags/%E8%AE%B0%E5%BF%86/">记忆</category>
       
       <category domain="https://hwnote.space/tags/%E8%AE%A4%E7%9F%A5/">认知</category>
-      
-      <category domain="https://hwnote.space/tags/%E7%94%9F%E6%B4%BB%E7%BE%8E%E5%AD%A6/">生活美学</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/04/village/#disqus_thread</comments>
@@ -1050,13 +1073,13 @@
       
       <category domain="https://hwnote.space/tags/%E5%AF%B9%E8%AF%9D/">对话</category>
       
-      <category domain="https://hwnote.space/tags/%E5%93%B2%E5%AD%A6/">哲学</category>
-      
       <category domain="https://hwnote.space/tags/%E6%84%8F%E8%AF%86/">意识</category>
       
       <category domain="https://hwnote.space/tags/%E8%87%AA%E7%94%B1%E6%84%8F%E5%BF%97/">自由意志</category>
       
       <category domain="https://hwnote.space/tags/%E6%B6%8C%E7%8E%B0/">涌现</category>
+      
+      <category domain="https://hwnote.space/tags/%E5%93%B2%E5%AD%A6/">哲学</category>
       
       
       <comments>https://hwnote.space/posts/2026/07/03/i-am-universe/#disqus_thread</comments>
@@ -1081,9 +1104,9 @@
       
       <category domain="https://hwnote.space/tags/%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89/">存在主义</category>
       
-      <category domain="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/">实践</category>
-      
       <category domain="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/">理想主义</category>
+      
+      <category domain="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/">实践</category>
       
       <category domain="https://hwnote.space/tags/%E4%BB%B7%E5%80%BC%E8%AE%BA/">价值论</category>
       
@@ -1170,9 +1193,9 @@
       
       <category domain="https://hwnote.space/tags/%E5%85%B3%E7%B3%BB/">关系</category>
       
-      <category domain="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/">反思</category>
-      
       <category domain="https://hwnote.space/tags/%E4%B8%BB%E4%BD%93%E6%80%A7/">主体性</category>
+      
+      <category domain="https://hwnote.space/tags/%E5%8F%8D%E6%80%9D/">反思</category>
       
       <category domain="https://hwnote.space/tags/%E8%AE%A4%E7%9F%A5/">认知</category>
       
@@ -1197,13 +1220,13 @@
       
       <category domain="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/">一些思考</category>
       
+      <category domain="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/">写作</category>
+      
       <category domain="https://hwnote.space/tags/%E6%88%90%E9%95%BF/">成长</category>
       
       <category domain="https://hwnote.space/tags/%E8%AE%B0%E5%BF%86/">记忆</category>
       
       <category domain="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/">理想主义</category>
-      
-      <category domain="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/">写作</category>
       
       
       <comments>https://hwnote.space/posts/2026/06/26/ten-years/#disqus_thread</comments>
@@ -1284,9 +1307,9 @@
       
       <category domain="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/">一些思考</category>
       
-      <category domain="https://hwnote.space/tags/%E7%88%B1%E6%83%85/">爱情</category>
-      
       <category domain="https://hwnote.space/tags/%E8%AE%B0%E5%BF%86/">记忆</category>
+      
+      <category domain="https://hwnote.space/tags/%E7%88%B1%E6%83%85/">爱情</category>
       
       <category domain="https://hwnote.space/tags/%E5%AE%9E%E8%B7%B5/">实践</category>
       
@@ -1710,11 +1733,11 @@
       
       <category domain="https://hwnote.space/tags/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/">一些思考</category>
       
+      <category domain="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/">写作</category>
+      
       <category domain="https://hwnote.space/tags/%E5%AD%98%E5%9C%A8%E4%B8%BB%E4%B9%89/">存在主义</category>
       
       <category domain="https://hwnote.space/tags/%E7%90%86%E6%83%B3%E4%B8%BB%E4%B9%89/">理想主义</category>
-      
-      <category domain="https://hwnote.space/tags/%E5%86%99%E4%BD%9C/">写作</category>
       
       
       <comments>https://hwnote.space/posts/2025/09/24/unknown/#disqus_thread</comments>
@@ -2506,31 +2529,6 @@
     </item>
     
     <item>
-      <title>优劣解距离法-TOPSIS</title>
-      <link>https://hwnote.space/posts/2025/04/01/topsis/</link>
-      <guid>https://hwnote.space/posts/2025/04/01/topsis/</guid>
-      <pubDate>Tue, 01 Apr 2025 10:14:11 GMT</pubDate>
-      
-      <description>一种基于模糊数学理论的多因素综合评价方法</description>
-      
-      
-      
-      
-      <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/">学习资源</category>
-      
-      <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/">数学建模</category>
-      
-      <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/%E8%AF%84%E4%BB%B7%E7%B1%BB%E6%A8%A1%E5%9E%8B/">评价类模型</category>
-      
-      
-      <category domain="https://hwnote.space/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/">数学建模</category>
-      
-      
-      <comments>https://hwnote.space/posts/2025/04/01/topsis/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
       <title>模糊综合评价法-FCE</title>
       <link>https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/</link>
       <guid>https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/</guid>
@@ -2552,6 +2550,31 @@
       
       
       <comments>https://hwnote.space/posts/2025/04/01/fuzzy-comprehensive-evaluation/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>优劣解距离法-TOPSIS</title>
+      <link>https://hwnote.space/posts/2025/04/01/topsis/</link>
+      <guid>https://hwnote.space/posts/2025/04/01/topsis/</guid>
+      <pubDate>Tue, 01 Apr 2025 10:14:11 GMT</pubDate>
+      
+      <description>一种基于模糊数学理论的多因素综合评价方法</description>
+      
+      
+      
+      
+      <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/">学习资源</category>
+      
+      <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/">数学建模</category>
+      
+      <category domain="https://hwnote.space/categories/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/%E8%AF%84%E4%BB%B7%E7%B1%BB%E6%A8%A1%E5%9E%8B/">评价类模型</category>
+      
+      
+      <category domain="https://hwnote.space/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/">数学建模</category>
+      
+      
+      <comments>https://hwnote.space/posts/2025/04/01/topsis/#disqus_thread</comments>
       
     </item>
     
